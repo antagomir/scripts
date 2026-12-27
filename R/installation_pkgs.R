@@ -218,6 +218,7 @@ cran.pkgs <- c(
 "NMF",
 "nortest",
 "nws",
+"ollamar",
 "openxlsx",
 "outliers",
 "ows4R",

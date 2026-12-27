@@ -16,7 +16,7 @@
 #update.packages()
 #biocLite()
 
-bioc.version <- "3.20"
+bioc.version <- "3.24"
 
 install.packages("BiocManager")
 library(BiocManager)
@@ -40,4 +40,4 @@ source("install_github.R")
 # source("install_universe.R")
 
 #upgrade.packages()
-update.packages(checkBuilt=TRUE)n
+update.packages(checkBuilt=TRUE)

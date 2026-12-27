@@ -95,6 +95,11 @@ df2025 <- x %>% filter(year == 2025) %>%
 		summarise(total = sum(downloads)) %>%
 		arrange(desc(total))
 
+df2026 <- x %>% filter(year == 2026) %>%
+                group_by(Package) %>%
+		summarise(total = sum(downloads)) %>%
+		arrange(desc(total))
+
 library(knitr)
 kable(df)
 
